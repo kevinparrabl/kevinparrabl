@@ -8,3 +8,5 @@ M'agrada la informàtica, la programació i els videojocs.
 
 El meu videojoc preferit és Zelda.
 
+![Imatge del meu perfil](foto.png)
+
